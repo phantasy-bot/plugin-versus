@@ -1,0 +1,63 @@
+{
+  "slug": "plugin-versus",
+  "packageName": "@phantasy/plugin-versus",
+  "displayName": "Versus",
+  "description": "Competitive versus-game plugin for Phantasy companions.",
+  "workspace": "character",
+  "extensionKind": "behavior",
+  "category": "games",
+  "tags": [
+    "versus",
+    "games",
+    "play",
+    "companion"
+  ],
+  "permissions": [],
+  "visibility": "public",
+  "repoUrl": "https://github.com/phantasy-bot/plugin-versus",
+  "sourceOfTruth": "standalone-repo",
+  "syncMode": "scaffold-package",
+  "phase": "scaffold-only",
+  "repoExists": true,
+  "npmPublished": false,
+  "phantasy": {
+    "displayName": "Versus",
+    "category": "games",
+    "tags": [
+      "versus",
+      "games",
+      "play",
+      "companion"
+    ],
+    "workspace": "character",
+    "extensionKind": "behavior",
+    "permissions": [],
+    "platforms": [
+      "node"
+    ],
+    "productionReady": false,
+    "adminSurface": {
+      "tabId": "versus",
+      "label": "Versus",
+      "section": "character",
+      "workspace": "character",
+      "kind": "generic",
+      "keywords": [
+        "versus",
+        "games",
+        "play",
+        "companion"
+      ]
+    },
+    "configSchema": {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    }
+  },
+  "exportedAt": "2026-03-15T15:23:37.118Z"
+}

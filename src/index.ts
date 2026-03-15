@@ -1,27 +1,42 @@
-import { BasePlugin, PluginManifest, PluginTool } from "@phantasy/core";
+import { BasePlugin, type PluginTool } from "@phantasy/agent/plugins";
 
-export class UversusPlugin extends BasePlugin {
-  readonly name = "versus";
-  readonly version = "1.0.0";
+export class VersusPlugin extends BasePlugin {
+  name = "versus";
+  version = "2.0.0";
+  description = "Competitive versus-game plugin for Phantasy companions.";
 
-  getManifest(): PluginManifest {
-    return {
-      name: this.name,
-      version: this.version,
-      description: "versus plugin for Phantasy",
-      author: "Phantasy",
-      license: "BUSL-1.1",
-      repository: "https://github.com/phantasy-bot/plugin-versus",
-    };
-  }
+  protected displayName = "Versus";
+  protected category = "games";
+  protected tags = ["versus","games","play","companion"];
+  protected permissions = [];
+  protected workspace = "character" as const;
+  protected extensionKind = "behavior" as const;
+  protected adminSurface =   {
+    "tabId": "versus",
+    "label": "Versus",
+    "section": "character",
+    "workspace": "character",
+    "kind": "generic",
+    "keywords": [
+      "versus",
+      "games",
+      "play",
+      "companion"
+    ]
+  } as const;
+  protected configSchema =   {
+    "type": "object",
+    "properties": {
+      "enabled": {
+        "type": "boolean",
+        "default": true
+      }
+    }
+  };
 
   getTools(): PluginTool[] {
     return [];
   }
-
-  async initialize(): Promise<void> {
-    console.log("[UversusPlugin] Initialized");
-  }
 }
 
-export default UversusPlugin;
+export default VersusPlugin;
