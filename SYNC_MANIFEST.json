@@ -16,10 +16,30 @@
   "visibility": "public",
   "repoUrl": "https://github.com/phantasy-bot/plugin-versus",
   "sourceOfTruth": "standalone-repo",
-  "syncMode": "scaffold-package",
-  "phase": "scaffold-only",
+  "syncMode": "source-extract",
+  "phase": "source-extracted",
   "repoExists": true,
   "npmPublished": false,
+  "sourceExtract": {
+    "sourcePath": "src/plugins/versus-plugin.ts",
+    "packageDependencies": {
+      "chess.js": "^1.4.0"
+    },
+    "replacements": [
+      {
+        "from": "import {\n  BasePlugin,\n  PluginContext,\n  PluginResponse,\n  PluginTool,\n  PluginConfig,\n} from \"@/plugins/base-plugin\";",
+        "to": "import {\n  BasePlugin,\n  PluginContext,\n  PluginResponse,\n  PluginTool,\n  PluginConfig,\n} from \"@phantasy/agent/plugins\";"
+      },
+      {
+        "from": "import type { AgentConfig } from \"@/types\";",
+        "to": "import type { AgentConfig } from \"@phantasy/agent/types\";"
+      },
+      {
+        "from": "import { kvService } from \"@/storage/kv/service\";\n",
+        "to": ""
+      }
+    ]
+  },
   "phantasy": {
     "displayName": "Versus",
     "category": "games",
@@ -59,5 +79,5 @@
       }
     }
   },
-  "exportedAt": "2026-03-15T15:23:37.118Z"
+  "exportedAt": "2026-03-15T15:51:04.959Z"
 }

@@ -40,6 +40,9 @@
   "peerDependencies": {
     "@phantasy/agent": "^2.0.0"
   },
+  "dependencies": {
+    "chess.js": "^1.4.0"
+  },
   "devDependencies": {
     "@types/node": "^24.0.0",
     "tsup": "^8.0.0",
