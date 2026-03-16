@@ -13,6 +13,7 @@
     "companion"
   ],
   "permissions": [],
+  "dependencies": [],
   "visibility": "public",
   "repoUrl": "https://github.com/phantasy-bot/plugin-versus",
   "sourceOfTruth": "standalone-repo",
@@ -52,6 +53,7 @@
     "workspace": "character",
     "extensionKind": "behavior",
     "permissions": [],
+    "pluginDependencies": [],
     "platforms": [
       "node"
     ],
@@ -79,5 +81,5 @@
       }
     }
   },
-  "exportedAt": "2026-03-15T15:51:04.959Z"
+  "exportedAt": "2026-03-16T02:20:40.129Z"
 }
