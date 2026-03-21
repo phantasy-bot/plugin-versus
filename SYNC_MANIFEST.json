@@ -1,0 +1,85 @@
+{
+  "slug": "plugin-versus",
+  "packageName": "@phantasy/plugin-versus",
+  "displayName": "Versus",
+  "description": "Competitive versus-game plugin for Phantasy companions.",
+  "workspace": "character",
+  "extensionKind": "behavior",
+  "category": "games",
+  "tags": [
+    "versus",
+    "games",
+    "play",
+    "companion"
+  ],
+  "permissions": [],
+  "dependencies": [],
+  "visibility": "public",
+  "repoUrl": "https://github.com/phantasy-bot/plugin-versus",
+  "sourceOfTruth": "standalone-repo",
+  "syncMode": "source-extract",
+  "phase": "source-extracted",
+  "repoExists": true,
+  "npmPublished": false,
+  "sourceExtract": {
+    "sourcePath": "src/plugins/versus-plugin.ts",
+    "packageDependencies": {
+      "chess.js": "^1.4.0"
+    },
+    "replacements": [
+      {
+        "from": "import {\n  BasePlugin,\n  PluginContext,\n  PluginResponse,\n  PluginTool,\n  PluginConfig,\n} from \"@/plugins/base-plugin\";",
+        "to": "import {\n  BasePlugin,\n  PluginContext,\n  PluginResponse,\n  PluginTool,\n  PluginConfig,\n} from \"@phantasy/agent/plugins\";"
+      },
+      {
+        "from": "import type { AgentConfig } from \"@/types\";",
+        "to": "import type { AgentConfig } from \"@phantasy/agent/types\";"
+      },
+      {
+        "from": "import { kvService } from \"@/storage/kv/service\";\n",
+        "to": ""
+      }
+    ]
+  },
+  "phantasy": {
+    "displayName": "Versus",
+    "category": "games",
+    "tags": [
+      "versus",
+      "games",
+      "play",
+      "companion"
+    ],
+    "workspace": "character",
+    "extensionKind": "behavior",
+    "permissions": [],
+    "pluginDependencies": [],
+    "platforms": [
+      "node"
+    ],
+    "productionReady": false,
+    "adminSurface": {
+      "tabId": "versus",
+      "label": "Versus",
+      "section": "character",
+      "workspace": "character",
+      "kind": "generic",
+      "keywords": [
+        "versus",
+        "games",
+        "play",
+        "companion"
+      ]
+    },
+    "configSchema": {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    }
+  },
+  "exportedAt": "2026-03-21T22:09:30.447Z"
+}
