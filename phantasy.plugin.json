@@ -1,0 +1,21 @@
+{
+  "name": "@phantasy/plugin-versus",
+  "version": "2.0.0",
+  "description": "Competitive versus-game plugin for Phantasy companions.",
+  "displayName": "Versus",
+  "workspace": "character",
+  "extensionKind": "behavior",
+  "adminSurface": {
+    "tabId": "versus",
+    "label": "Versus",
+    "section": "character",
+    "workspace": "character",
+    "kind": "generic",
+    "keywords": [
+      "versus",
+      "games",
+      "play",
+      "companion"
+    ]
+  }
+}
